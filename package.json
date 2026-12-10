@@ -27,7 +27,7 @@
     "react-dom": "19.2.8",
     "react-icons": "5.7.0",
     "swagger-ui-dist": "5.32.14",
-    "viem": "2.55.19",
+    "viem": "2.58.10",
     "wagmi": "3.7.6"
   },
   "devDependencies": {
@@ -41,7 +41,7 @@
     "roughjs": "4.6.6",
     "tailwindcss": "4.3.3",
     "typescript": "5.9.3",
-    "wrangler": "4.152.0"
+    "wrangler": "4.172.1"
   },
   "overrides": {
     "undici": "7.30.1"
